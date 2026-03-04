@@ -16,8 +16,8 @@ public class DatosHojaVida {
     private String[] habilidadesBlandas = {"Trabajo en equipo", "Comunicación", "Resolución de problemas"};
     private String idiomas = "Español - Nativo\nEnglish - Básico (B2)";
     private String perfil = "yo soy la bestia pa lo que me pongan , solo es que me pongan una sola guia y tin resuelvo nada que con google no se pueda .";
-    private String experiencia = "2024-2025\n[Cargo el que me pongan ] - [Empresa]\n[Ciudad]";
-    private String educacion = "2020-2025\n[Carrera] - [Universidad]\n[Ciudad]";
+    private String experiencia = "2024-2025\n[Cargo el que me pongan ] - [Empresa]\n[POPAYAN]";
+    private String educacion = "2020-2025\n[ING INFORMATICA] - [UNIMAYOR ]\n[POPAYAN]";
     private String[] areasInteres = {"Estructura de Datos", "Algoritmos", "Ingeniería de Software"};
     private String proyectos = "• [RULET PLAY] - [CASINO VIRTUAL ACT PARA GANAR Y PERDER CASH]";
     // =================================================
